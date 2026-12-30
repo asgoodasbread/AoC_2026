@@ -1,7 +1,7 @@
 # 🎄 Advent of Code 2026
 
-![Stars](https://img.shields.io/badge/stars-17%2F24-yellow)
-![Days](https://img.shields.io/badge/days%20completed-8%2F12-green)
+![Stars](https://img.shields.io/badge/stars-20%2F24-yellow)
+![Days](https://img.shields.io/badge/days%20completed-10%2F12-green)
 ![Python](https://img.shields.io/badge/python-3.14-blue)
 
 My Python solutions for [Advent of Code 2026](https://adventofcode.com/2026).
@@ -18,7 +18,8 @@ My Python solutions for [Advent of Code 2026](https://adventofcode.com/2026).
 | [6](Day6.py) | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | Breadth-first search, Manhattan distances |
 | [7](Day7.py) | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | Recursion, linear least squares |
 | [8](Day8.py) | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | Direct index calculation instead of building the string |
-| [9](Day9.py) | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | 🚧 | Constraint propagation on a grid |
+| [9](Day9.py) | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ | Constraint propagation, backtracking |
+| [10](Day10.py) | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | Memoized shelter assignment, A* search over robot positions |
 
 ⭐ solved · 🚧 in progress
 
@@ -36,9 +37,10 @@ Median time to run each script, including Python startup (about 25 ms) and impor
 | 6 | 1.25 s | Part 2 |
 | 7 | 604 ms | Part 2 |
 | 8 | 41 ms | Both parts |
-| 9 | 382 ms | Part 1 |
+| 9 | 19.2 s | Both parts |
+| 10 | 1.64 s | Part 2 |
 
-Measured on an AMD Ryzen 5 7600 with Windows 11 and Python 3.14.8. Five runs per day, three for Day 3.
+Measured on an AMD Ryzen 5 7600 with Windows 11 and Python 3.14.8. Five runs per day, three for Days 3 and 9.
 
 ## Running the solutions
 
@@ -54,4 +56,4 @@ Save your own puzzle input as `inputs/input_day<N>.txt`, then run a day from the
 python Day1.py
 ```
 
-On some days the Part 1 call is commented out. Uncomment `part_1()` in the file to run it.
+On some days the Part 1 call is commented out or left out. Uncomment or add `part_1()` in the file to run it.

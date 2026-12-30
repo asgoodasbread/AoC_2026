@@ -89,7 +89,7 @@ def bfs_part_2():
                     queue.append((new_robot_positions, steps + 1))
     print(math.prod(step_counts))
 
-def part_2_aStart():
+def part_2_aStar():
     def h(robots):
         return max(to_shelter[pos] for pos in robots)
     step_counts = []
@@ -125,4 +125,7 @@ def part_2_aStart():
                     heapq.heappush(heap, (new_steps + h(new_robot_positions), new_steps, new_robot_positions))
     print(math.prod(step_counts))
 
-part_2_aStart()
+start = time.perf_counter()
+part_2_aStar()
+elapsed = time.perf_counter() - start
+print(f'{elapsed:.4f} s')
